@@ -145,6 +145,8 @@ npm run dev
 - React frontend loads on `http://localhost:5173` with QuickBite branding, live backend status, 4 MERN architecture cards, and interactive `POST /api/message` echo confirmation.
 - Store screenshots in `EXP 1/screenshots/`.
 
+![QuickBite EXP 1 MERN Output](screenshots/quickbite-exp1-output.png)
+
 ---
 
 ## 7. Result

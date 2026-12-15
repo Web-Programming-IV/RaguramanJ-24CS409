@@ -94,6 +94,12 @@ Demo accounts seeded on startup (password: `QuickBite@123`):
 - Requests to `/api/protected/users` as a `rider` or `manager` return `403 Forbidden`, while `admin` receives `200 OK`.
 - Store login and role-access screenshots in `EXP 4/screenshots/`.
 
+![QuickBite JWT Login](screenshots/login-jwt.jpg)
+
+![Admin JWT Workspace](screenshots/admin-jwt-workspace.png)
+
+![Rider JWT Workspace](screenshots/rider-jwt-workspace.png)
+
 ---
 
 ## 7. Result

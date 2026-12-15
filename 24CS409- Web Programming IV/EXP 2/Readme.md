@@ -101,6 +101,8 @@ QuickBite EXP 2 API running on http://localhost:5000
 - `POST /api/orders` automatically looks up the referenced `Food` item, calculates `total = price * quantity`, and populates food & rider details.
 - Save your Postman and MongoDB Compass screenshots in `EXP 2/screenshots/`.
 
+![GET All Foods Output](screenshots/get-foods.png)
+
 ---
 
 ## 7. Result

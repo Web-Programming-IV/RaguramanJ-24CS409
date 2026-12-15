@@ -85,6 +85,12 @@ npm run dev
 - Creating orders, updating statuses, adding dishes, and toggling dish availability immediately update Dashboard KPIs and persist across refreshes.
 - Store desktop and mobile screenshots in `EXP 3/screenshots/`.
 
+![QuickBite Dashboard](screenshots/dashboard.png)
+
+![QuickBite Orders Management](screenshots/orders.png)
+
+![QuickBite Food Menu](screenshots/food-menu.png)
+
 ---
 
 ## 7. Result

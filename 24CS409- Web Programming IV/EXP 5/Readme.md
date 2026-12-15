@@ -89,6 +89,12 @@ npm run dev
 - Server errors (`400`, `401`, `409`, `500`) and offline network errors are caught and displayed gracefully in the UI.
 - Store screenshots in `EXP 5/screenshots/`.
 
+![QuickBite Registration Validation](screenshots/register-form.jpg)
+
+![Password Strength & Valid Fields](screenshots/register-strong-password.jpg)
+
+![QuickBite Login Validation](screenshots/login-validation.jpg)
+
 ---
 
 ## 7. Result
