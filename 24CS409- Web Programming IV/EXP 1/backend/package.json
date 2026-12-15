@@ -1,0 +1,16 @@
+{
+  "name": "quickbite-exp1-backend",
+  "version": "1.0.0",
+  "description": "EXP 1 - Introduction to MERN Stack (QuickBite Express Server)",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
