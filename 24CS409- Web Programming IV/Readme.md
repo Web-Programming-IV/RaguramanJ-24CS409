@@ -11,7 +11,7 @@ Official MERN Stack laboratory project for **24CS409 – Web Programming IV** fe
 - `EXP 4/` — User Authentication with JWT
 - `EXP 5/` — Form Validation and Error Handling in React
 - `EXP 6/` — Connecting Frontend with Backend (Full-Stack Application)
-- `EXP 7/` — Real-Time Web Application using WebSockets *(upcoming)*
+- `EXP 7/` — Real-Time Web Application using WebSockets
 - `EXP 8/` — Integrating MongoDB with React for Data Display *(upcoming)*
 - `EXP 9/` — Advanced Data Operations with MongoDB *(upcoming)*
 - `EXP 10/` — Deployment of MERN Application on Cloud *(upcoming)*
