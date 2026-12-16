@@ -13,7 +13,7 @@ Official MERN Stack laboratory project for **24CS409 – Web Programming IV** fe
 - `EXP 6/` — Connecting Frontend with Backend (Full-Stack Application)
 - `EXP 7/` — Real-Time Web Application using WebSockets
 - `EXP 8/` — Integrating MongoDB with React for Data Display
-- `EXP 9/` — Advanced Data Operations with MongoDB *(upcoming)*
+- `EXP 9/` — Advanced Data Operations with MongoDB
 - `EXP 10/` — Deployment of MERN Application on Cloud *(upcoming)*
 
 ## Quick Start (Full-Stack App)

@@ -1,0 +1,9 @@
+{
+  "name": "quickbite-exp9-advanced-mongo-test",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "EXP 9 - Advanced MongoDB Operations Verification",
+  "scripts": {
+    "test": "node verify-advanced-mongo.mjs"
+  }
+}
