@@ -14,7 +14,7 @@ Official MERN Stack laboratory project for **24CS409 – Web Programming IV** fe
 - `EXP 7/` — Real-Time Web Application using WebSockets
 - `EXP 8/` — Integrating MongoDB with React for Data Display
 - `EXP 9/` — Advanced Data Operations with MongoDB
-- `EXP 10/` — Deployment of MERN Application on Cloud *(upcoming)*
+- `EXP 10/` — Deployment of MERN Application on Cloud
 
 ## Quick Start (Full-Stack App)
 1. Configure `backend/.env` and `frontend/.env` from their `.env.example` templates.

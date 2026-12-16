@@ -1,0 +1,9 @@
+{
+  "name": "quickbite-exp10-deployment-check",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "EXP 10 - QuickBite Cloud Deployment Readiness Verification",
+  "scripts": {
+    "test": "node verify-production-readiness.mjs"
+  }
+}
