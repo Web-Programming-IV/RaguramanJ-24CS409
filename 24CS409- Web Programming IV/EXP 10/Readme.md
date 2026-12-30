@@ -118,10 +118,16 @@ Once deployed on Vercel + Render + MongoDB Atlas, test:
 - Production frontend build (`npm --prefix frontend run build`) succeeded cleanly (`frontend/dist/`).
 - Automated production verification (`EXP 10/backend/verify-production-readiness.mjs`) passed in `NODE_ENV=production` verifying `GET /`, `GET /api/health`, production CORS (`https://quickbite-cloud.vercel.app` allowed, untrusted origin `403`), JWT login, and MongoDB aggregations.
 
-### Screenshot Checklist (Save in `EXP 10/screenshots/`)
-- [ ] `mongodb-atlas-cluster.png` — MongoDB Atlas M0 cluster & collections
-- [ ] `render-backend-live.png` — Render live `/api/health` response
-- [ ] `vercel-frontend-live.png` — Live deployed QuickBite app on Vercel
+### Screenshots (`EXP 10/screenshots/`)
+- [x] `production-health-endpoint.png` — Backend running in `NODE_ENV=production` verifying MongoDB & Socket.IO readiness
+- [x] `production-frontend-build.png` — Compiled `frontend/dist` production build connected to the production backend
+- [ ] `mongodb-atlas-cluster.png` — MongoDB Atlas M0 cluster & collections *(capture after cloud deploy)*
+- [ ] `render-backend-live.png` — Render live `/api/health` response *(capture after cloud deploy)*
+- [ ] `vercel-frontend-live.png` — Live deployed QuickBite app on Vercel *(capture after cloud deploy)*
+
+![Production Backend Health Endpoint](screenshots/production-health-endpoint.png)
+
+![Production Frontend Build Connected](screenshots/production-frontend-build.png)
 
 ---
 

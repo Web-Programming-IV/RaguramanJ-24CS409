@@ -95,10 +95,16 @@ npm run dev
 - Automated test `EXP 8/backend/verify-mongodb-integration.mjs` verified MongoDB seeding, Dish creation (`Food.findById`), Order creation with populated Food reference (`Order.findById(...).populate('food')`), RBAC (`403` for Rider on `/api/users`), and `DELETE` cleanup.
 - Frontend production build (`npm --prefix frontend run build`) succeeded cleanly.
 
-### Screenshot Checklist (Save in `EXP 8/screenshots/`)
-- [ ] `mongodb-dashboard-data.png` — Dashboard & Orders displaying live MongoDB records
-- [ ] `mongodb-menu-crud.png` — Dish created/updated in Menu & Kitchens
-- [ ] `empty-state-ui.png` — Empty state displayed when no records match
+### Screenshots (`EXP 8/screenshots/`)
+- [x] `mongodb-dashboard-data.png` — Dashboard & Orders displaying live MongoDB records
+- [x] `mongodb-menu-crud.png` — Dish created/updated in Menu & Kitchens
+- [x] `empty-state-ui.png` — Empty state displayed when no records match
+
+![MongoDB Dashboard Data](screenshots/mongodb-dashboard-data.png)
+
+![MongoDB Menu CRUD](screenshots/mongodb-menu-crud.png)
+
+![Reusable Empty State UI](screenshots/empty-state-ui.png)
 
 ---
 

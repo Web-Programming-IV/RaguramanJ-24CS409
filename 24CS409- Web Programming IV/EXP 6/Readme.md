@@ -99,10 +99,19 @@ npm run dev
 - Automated test `EXP 6/backend/verify-integration.mjs` verified CORS allowance (`http://localhost:5173`), CORS rejection (`403` for unauthorized origin), registration (`201`), JWT `/api/auth/me` (`200`), menu creation (`201`), order creation (`201`), status update (`200`), and RBAC enforcement (`403` for Manager on `/api/users`, `200` for Admin).
 - `npm --prefix frontend run build` compiled the React production bundle cleanly.
 
-### Screenshot Checklist (Save in `EXP 6/screenshots/`)
-- [ ] `network-tab-api.png` — Browser Network tab showing `200` / `201` API requests to `http://localhost:5000/api`
-- [ ] `dashboard-connected.png` — QuickBite Dashboard showing `API Connected` badge and live backend data
-- [ ] `order-created-success.png` — Placing a new order and seeing the green confirmation banner
+### Screenshots (`EXP 6/screenshots/`)
+- [x] `dashboard-connected.png` — QuickBite Dashboard showing `API Connected` badge and live backend data
+- [x] `order-created-success.png` — Placing a new order and seeing the green confirmation banner
+- [x] `api-health-response.png` — Browser JSON output from `GET /api/health`
+- [x] `api-offline-error.png` — Frontend `API Offline` badge and `Retry` error banner when backend is stopped
+
+![QuickBite Connected Dashboard](screenshots/dashboard-connected.png)
+
+![Order Created Confirmation](screenshots/order-created-success.png)
+
+![Backend API Health JSON](screenshots/api-health-response.png)
+
+![API Offline Error Handling](screenshots/api-offline-error.png)
 
 ---
 

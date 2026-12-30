@@ -87,10 +87,16 @@ npm run dev
 - Automated test `EXP 9/backend/verify-advanced-mongo.mjs` verified schema indexes, menu category/availability filters & price sorting, order pagination (`page=1&limit=2`), regex searching, empty search results, user role filtering, MongoDB `$group` aggregation (`totalOrders: 5`, `totalRevenue: 102.75`, `categoryStats: 5`), and `400` validation rejections on invalid query params/IDs.
 - Frontend production build (`npm --prefix frontend run build`) succeeded cleanly.
 
-### Screenshot Checklist (Save in `EXP 9/screenshots/`)
-- [ ] `aggregation-dashboard.png` — Dashboard showing MongoDB `$group` category statistics & totals
-- [ ] `orders-filter-sort-pagination.png` — Orders view with search, status filter, sort, and pagination bar
-- [ ] `menu-price-sort-filter.png` — Menu view filtered and sorted by price
+### Screenshots (`EXP 9/screenshots/`)
+- [x] `aggregation-dashboard.png` — Dashboard showing MongoDB `$group` category statistics & totals
+- [x] `orders-filter-sort-pagination.png` — Orders view with search, status filter, sort, and pagination bar
+- [x] `menu-price-sort-filter.png` — Menu view filtered and sorted by price
+
+![MongoDB Aggregation Pipeline Dashboard](screenshots/aggregation-dashboard.png)
+
+![Orders Filter Sort and Pagination](screenshots/orders-filter-sort-pagination.png)
+
+![Menu Availability Filter and Price Sort](screenshots/menu-price-sort-filter.png)
 
 ---
 

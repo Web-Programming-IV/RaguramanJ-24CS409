@@ -97,10 +97,16 @@ npm run dev
 - Automated test `EXP 7/backend/verify-websocket.mjs` confirmed unauthenticated/invalid tokens are rejected (`Unauthorized`), Admin/Manager/Rider sockets connect with JWT, `order:created` and `order:statusUpdated` arrive in real time, and restricted `admin:alert` events are NOT delivered to Rider sockets.
 - Frontend production build (`npm --prefix frontend run build`) succeeded cleanly.
 
-### Screenshot Checklist (Save in `EXP 7/screenshots/`)
-- [ ] `two-sessions-live-order.png` — Two browser sessions showing instant order sync without refresh
-- [ ] `live-notifications-bell.png` — Notification Bell dropdown displaying live WebSocket alerts
-- [ ] `websocket-status-badge.png` — Topbar showing `API Connected` and `Live Socket`
+### Screenshots (`EXP 7/screenshots/`)
+- [x] `two-sessions-live-order.png` — Two browser sessions showing instant order sync without refresh
+- [x] `live-notifications-bell.png` — Notification Bell dropdown displaying live WebSocket alerts
+- [x] `websocket-status-badge.png` — Topbar showing `API Connected`, `Live Socket`, and live status banner
+
+![Two Sessions Real-Time Order Sync](screenshots/two-sessions-live-order.png)
+
+![Live Notifications Bell Dropdown](screenshots/live-notifications-bell.png)
+
+![WebSocket Live Status Badge](screenshots/websocket-status-badge.png)
 
 ---
 
